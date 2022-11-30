@@ -1,5 +1,9 @@
 # Releases history
 
+## 7.2.x
+
+Camel 3, Spring upgrade. Dropping log4j1 remnants entirely.
+
 ## 7.1.x 
 Dropped support for java 8 in poms-shared too. Compiling to java 11. Applications are using java 17, and themselves compiled to java 17.
 
